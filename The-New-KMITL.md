@@ -4,6 +4,9 @@
 ## Test Script
 - ให้ผู้ใช้ทดลองค้นหาปฏิทินการศึกษา เพื่อค้นหาวันที่สามารทำการเพิ่ม เปลื่อน ถอนรายวิชาได้ สำหรับปีการศึกษาปัจจุบัน
 
+## เอกสารการออกแบบ
+![The New KMITL App](https://github.com/wirunpong-j/The-New-KMITL/blob/master/img/The%20New%20KMITL%20App.png)
+
 ## Feedback จากการใช้ legacy app
 ### Video Legacy App Usability Test (สามารถดูได้จากการคลิกที่รูป)
 [![IMAGE ALT TEXT](https://github.com/wirunpong-j/The-New-KMITL/blob/master/img/img3.png)](https://www.youtube.com/watch?v=X0NqvTSkED8&feature=youtu.be "Legacy App Usability Test")
